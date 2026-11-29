@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("space-grotesk.woff") format("woff");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --paper: #f5f3ed;
@@ -8,7 +16,7 @@
   --bright: #e85c40;
   --dark: #1a1c19;
   --measure: min(100% - 6.5rem, 86rem);
-  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-family: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
   font-synthesis: none;
   line-height: 1.5;
   background: var(--paper);
@@ -50,7 +58,7 @@ button { font: inherit; }
   align-items: center;
   gap: .6rem;
   font-size: .96rem;
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: -.015em;
   text-decoration: none;
   white-space: nowrap;
@@ -91,9 +99,9 @@ button { font: inherit; }
 .hero h1 {
   margin-left: -.065em;
   font-size: clamp(5.7rem, 11.55vw, 12.6rem);
-  font-weight: 800;
-  line-height: .81;
-  letter-spacing: -.09em;
+  font-weight: 700;
+  line-height: .87;
+  letter-spacing: -.069em;
 }
 .hero h1 .period { color: var(--bright); }
 .hero-copy > p:not(.eyebrow) {
@@ -145,7 +153,7 @@ button { font: inherit; }
 .feature-caption strong {
   display: block;
   font-size: clamp(1.4rem, 2.2vw, 2rem);
-  letter-spacing: -.055em;
+  letter-spacing: -.044em;
   line-height: 1.15;
 }
 .feature-caption small { display: block; margin-top: .28rem; color: var(--muted); font-size: .94rem; }
@@ -169,20 +177,18 @@ button { font: inherit; }
 .section-heading {
   margin-bottom: clamp(1.5rem, 3vw, 2.65rem);
   font-size: clamp(2.55rem, 5vw, 5.1rem);
-  font-weight: 750;
+  font-weight: 700;
   line-height: 1;
-  letter-spacing: -.075em;
+  letter-spacing: -.058em;
 }
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2.25rem); }
 .project-card .media { aspect-ratio: 1.24; }
 .project-card .bitflip { background: #f5ac22; }
-.project-card .xchange img { object-position: center 58%; }
-.project-card .torched img { object-position: center 40%; }
 .project-card .eyebrow { margin: 1.05rem 0 .37rem; font-size: .875rem; letter-spacing: .05em; }
 .project-card h3, .archive-card h3 {
   font-size: clamp(1.45rem, 2.8vw, 2.6rem);
   line-height: 1.1;
-  letter-spacing: -.06em;
+  letter-spacing: -.049em;
 }
 .project-card p:not(.eyebrow) { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-height: 1.45; }
 .project-card:hover h3, .archive-card:hover h3 { color: var(--accent); }
@@ -224,8 +230,8 @@ button { font: inherit; }
 .site-footer h2 {
   font-size: clamp(2.6rem, 6.8vw, 6.6rem);
   line-height: .93;
-  font-weight: 750;
-  letter-spacing: -.075em;
+  font-weight: 700;
+  letter-spacing: -.058em;
 }
 .footer-link { border-color: var(--paper); background: var(--paper); color: var(--ink); }
 .footer-link:hover { color: var(--paper); }
@@ -254,9 +260,9 @@ button { font: inherit; }
 .case-intro h1 {
   margin-top: .8rem;
   font-size: clamp(3.2rem, 7.5vw, 8.5rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: .91;
-  letter-spacing: -.085em;
+  letter-spacing: -.065em;
   overflow-wrap: anywhere;
 }
 .case-intro .subtitle {
@@ -267,7 +273,6 @@ button { font: inherit; }
   letter-spacing: -.025em;
 }
 .case-intro .media { aspect-ratio: 1.23; }
-.case-intro .media.xchange img { object-position: center 57%; }
 .case-facts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
@@ -287,7 +292,7 @@ button { font: inherit; }
 .case-story h2 {
   margin-bottom: .6rem;
   font-size: clamp(1.7rem, 3vw, 2.5rem);
-  letter-spacing: -.055em;
+  letter-spacing: -.044em;
   line-height: 1.1;
 }
 .case-story p { max-width: 41rem; color: var(--muted); font-size: clamp(1rem, 1.45vw, 1.18rem); }
@@ -318,7 +323,7 @@ button { font: inherit; }
   border-top: 1px solid var(--rule);
   padding-block: 1.1rem;
 }
-.next-case a { font-size: clamp(1.35rem, 3vw, 2.35rem); font-weight: 750; letter-spacing: -.05em; }
+.next-case a { font-size: clamp(1.35rem, 3vw, 2.35rem); font-weight: 700; letter-spacing: -.05em; }
 .next-case a:hover { color: var(--accent); }
 
 .viewer {
